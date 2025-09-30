@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rental Application - Fillable</title>
+  <style>
+    body{font-family: Arial,Helvetica,sans-serif;max-width:900px;margin:30px auto;padding:20px;}
+    h1{font-size:24px;text-align:center}
+    label{display:block;margin-top:12px;font-weight:600}
+    input[type=text], input[type=email], input[type=tel], input[type=date], textarea, select{
+      width:100%;padding:8px;margin-top:6px;border:1px solid #ccc;border-radius:4px;
+    }
+    .row{display:flex;gap:12px;}
+    .col{flex:1}
+    .small{width:150px}
+    .section{border:1px solid #eee;padding:12px;border-radius:6px;margin-top:16px;background:#fafafa}
+    .checkboxes label{display:inline-block;margin-right:16px;font-weight:normal}
+    button{margin-top:16px;padding:10px 18px;border:none;background:#2563eb;color:white;border-radius:6px;font-size:16px}
+    .muted{font-size:12px;color:#666;margin-top:8px}
+  </style>
+</head>
+<body>
+  <h1>🏠 Rental Application</h1>
+  <!-- Submissions will go directly to Rmari3h@gmail.com -->
+  <form action="https://formsubmit.co/Rmari3h@gmail.com" method="POST">
+    <div class="section">
+      <h3>Property Information</h3>
+      <label>Property Address<input type="text" name="property_address" required></label>
+      <div class="row">
+        <label class="col small">Unit #<input type="text" name="unit_number"></label>
+        <label class="col small">Rent Amount<input type="text" name="rent_amount"></label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Application Fee</h3>
+      <div class="row">
+        <label class="col small">Amount<input type="text" name="application_fee"></label>
+        <label class="col">Receipt #<input type="text" name="receipt_number"></label>
+      </div>
+      <div class="checkboxes">
+        <label><input type="checkbox" name="paid_by_cash"> Cash</label>
+        <label><input type="checkbox" name="paid_by_check"> Check</label>
+        <label><input type="checkbox" name="paid_by_other"> Other</label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Applicant Information</h3>
+      <label>Full Name<input type="text" name="applicant_name" required></label>
+      <div class="row">
+        <label class="col small">DOB<input type="date" name="applicant_dob"></label>
+        <label class="col small">SSN (last 4)<input type="text" name="applicant_ssn" maxlength="4"></label>
+      </div>
+      <label>Phone<input type="tel" name="applicant_phone"></label>
+      <label>Email<input type="email" name="applicant_email"></label>
+      <label>Driver's License # / State<input type="text" name="applicant_license"></label>
+    </div>
+
+    <div class="section">
+      <h3>Co-Applicant Information</h3>
+      <label>Full Name<input type="text" name="coapplicant_name"></label>
+      <div class="row">
+        <label class="col small">DOB<input type="date" name="coapplicant_dob"></label>
+        <label class="col small">SSN (last 4)<input type="text" name="coapplicant_ssn" maxlength="4"></label>
+      </div>
+      <label>Phone<input type="tel" name="coapplicant_phone"></label>
+      <label>Email<input type="email" name="coapplicant_email"></label>
+      <label>Driver's License # / State<input type="text" name="coapplicant_license"></label>
+    </div>
+
+    <div class="section">
+      <h3>Current Residence</h3>
+      <label>Address<textarea name="current_address" rows="2"></textarea></label>
+      <div class="row">
+        <label class="col">Landlord Name / Phone<input type="text" name="landlord_contact"></label>
+        <label class="col small">Monthly Rent<input type="text" name="current_rent"></label>
+      </div>
+      <label>Reason for Leaving<input type="text" name="reason_leaving"></label>
+    </div>
+
+    <div class="section">
+      <h3>Employment</h3>
+      <label>Employer<input type="text" name="employer"></label>
+      <div class="row">
+        <label class="col">Job Title / Supervisor<input type="text" name="job_title"></label>
+        <label class="col small">Start Date<input type="date" name="start_date"></label>
+      </div>
+      <label>Employer Phone<input type="tel" name="employer_phone"></label>
+      <label>Monthly Income<input type="text" name="monthly_income"></label>
+    </div>
+
+    <div class="section">
+      <h3>Other</h3>
+      <label>Number of Occupants<input type="text" name="occupants"></label>
+      <div class="checkboxes">
+        <label><input type="checkbox" name="pets_yes"> Pets</label>
+      </div>
+      <label>Pets (Type / Breed)<input type="text" name="pets_info"></label>
+      <label>Vehicles (Make / Model / License)<input type="text" name="vehicles"></label>
+    </div>
+
+    <div class="section">
+      <h3>Consent</h3>
+      <p class="muted">By submitting this form I certify that the information is true and authorize verification of references, employment, rental history, credit, and criminal background. I understand the application fee is non-refundable.</p>
+      <label><input type="checkbox" name="consent" required> I agree</label>
+    </div>
+
+    <!-- Spam prevention + redirect -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://formsubmit.co/thankyou">
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <p class="muted">Form submissions will be sent to Rmari3h@gmail.com.</p>
+</body>
+</html>
